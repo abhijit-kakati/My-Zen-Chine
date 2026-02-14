@@ -1,0 +1,7 @@
+{
+  "name": "Zen Chime",
+  "description": "A minimalist, beautifully animated interval timer that plays a gentle chime or AI-generated voice reminder at set intervals. Features fluid motion and theme support.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
